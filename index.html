@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amr ❤️ Nagham</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+      text-align: center;
+    }
+    .box {
+      background: rgba(0,0,0,0.25);
+      padding: 25px;
+      border-radius: 16px;
+      width: 90%;
+      max-width: 400px;
+      animation: fadeIn 1.5s ease;
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      margin-top: 10px;
+      font-size: 16px;
+    }
+    button {
+      background: #ff5e78;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff3b5c;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="login">
+    <h2>💖 Heart Link 💖</h2>
+    <p>ادخلي كلمة السر</p>
+    <input type="password" id="password" placeholder="كلمة السر">
+    <button onclick="check()">دخول</button>
+  </div>
+
+  <div class="box" id="message" style="display:none">
+    <h2>نغم ❤️</h2>
+    <p>
+      من غير مقدمات<br><br>
+      إنتِ من أحلى الحاجات اللي دخلت حياتي  
+      من أول مرة شوفتك حسّيت إن في حاجة مختلفة  
+      حاجة بتطمن وبتفرح في نفس الوقت<br><br>
+
+      وجودك فارق  
+      وضحكتك بتعلّم  
+      وأي وقت بنتكلم فيه بحس إني في مكاني<br><br>
+
+      الكلام عمره ما هيكفي  
+      بس ده جزء بسيط من اللي في قلبي<br><br>
+
+      <strong>اللي جاي أحلى 💕</strong>
+    </p>
+    <button>ابدأي الرحلة 💖</button>
+  </div>
+
+<script>
+  function check() {
+    const pass = document.getElementById("password").value;
+    if (pass === "25/5") {
+      document.getElementById("login").style.display = "none";
+      document.getElementById("message").style.display = "block";
+    } else {
+      alert("كلمة السر غلط 😅");
+    }
+  }
+</script>
+
+</body>
+</html>
